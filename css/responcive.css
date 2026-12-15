@@ -1,0 +1,462 @@
+@media (max-width: 1024px) {
+    .logo {
+        width: 15%;
+    }
+
+    .nav {
+        width: 70%;
+    }
+
+    .cta {
+        width: 15%;
+    }
+
+    .cta button {
+        font-size: 12px;
+    }
+
+    .nav ul li a {
+        padding: 5px 10px;
+    }
+
+    .hero-headding h1 {
+        font-size: 38px;
+        line-height: 48px;
+    }
+
+    .img-row {
+        width: 100%;
+    }
+
+    .review-row {
+        flex-wrap: wrap;
+    }
+
+    .hero-btn {
+        flex-direction: column;
+        align-items: start;
+        gap: 20px;
+    }
+
+    .review-headding h1 {
+        font-size: 16px;
+        line-height: 26px;
+        font-weight: 600;
+        color: var(--primary-color);
+    }
+
+    .future-proof-headding-row {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .future-proof-card-row {
+        flex-wrap: wrap;
+    }
+
+    .future-proof-card {
+        width: 45%;
+
+    }
+
+    .future-proof {
+        gap: 40px;
+    }
+
+    .career-outcome-card-detail-info {
+        flex-wrap: wrap;
+
+    }
+
+    .career-outcome-card-detail-info-col-2-btn {
+        justify-content: start;
+    }
+
+    .career-outcome-card-detail-info-col {
+        gap: 0;
+    }
+
+    .career-section-headding {
+        width: 75%;
+    }
+
+    .career-section-headding h1 {
+        font-size: 50px;
+    }
+
+    .contact-cta-info {
+        flex-wrap: wrap;
+    }
+
+    .contact-cta-info-card {
+        width: 45%;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: start;
+        gap: 20px;
+        padding: 20px 35px;
+    }
+
+    .contact-form-section {
+        flex-direction: column-reverse;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo {
+        width: 50%;
+
+    }
+
+    .cta {
+        width: 50%;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .cta a:last-child {
+        display: flex;
+    }
+
+    .hero-section {
+        flex-direction: column;
+    }
+
+    .why-choose-card-row {
+        flex-wrap: wrap;
+    }
+
+    .why-choose-card {
+        width: 45%;
+    }
+
+    .future-proof-headding-list {
+        justify-content: start;
+    }
+
+    .future-proof-card {
+        width: 100%;
+    }
+
+    .industry-section-card-row {
+        flex-wrap: wrap;
+    }
+
+    .industry-section-headding h1 {
+        font-size: 30px;
+        line-height: 36px;
+    }
+
+    .career-outcome-headding h2 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .career-outcome-card-detail-info-col-headding {
+        gap: 5px;
+    }
+
+    .career-outcome-card-row {
+        flex-wrap: wrap;
+    }
+
+    .career-outcome-headding h2 {
+        font-size: 22px;
+        line-height: 30px;
+        text-align: center;
+    }
+
+    .career-section-headding h1 {
+        font-size: 40px;
+        line-height: 50px;
+    }
+
+    .footer-top {
+        flex-wrap: wrap;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .footer-bottom-col-2 {
+        justify-content: start;
+    }
+
+    .footer-logo-section {
+        width: 45%;
+    }
+
+    .footer-nav {
+        width: 45%;
+    }
+
+    .footer-info {
+        width: 45%;
+    }
+
+    .review-content {
+        width: 45%;
+        flex-wrap: wrap;
+    }
+
+    .ready-section-row {
+        flex-wrap: wrap;
+
+    }
+
+    .ready-section-row-cta {
+        justify-content: start;
+    }
+
+    .Community-section-row-list {
+        flex-wrap: wrap;
+    }
+
+    .Community-section-row-list ul {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .Community-section-row-list ul li {
+        width: 45%;
+    }
+
+    .Community-section-row-list ul li:nth-child(3) {
+        border: none;
+    }
+}
+
+@media (max-width: 425px) {
+    .cta button {
+        display: none;
+    }
+
+    .cta {
+        flex-direction: row-reverse;
+    }
+
+    .why-choose-card {
+        width: 100%;
+    }
+
+    .future-proof-headding-section h2 {
+        font-size: 26px;
+        line-height: 32px;
+    }
+
+    .future-proof-headding-list ul {
+        flex-direction: column;
+        gap: 30px;
+        align-items: start;
+    }
+
+    .career-section-headding {
+        width: 100%;
+    }
+
+    .career-section-headding h1 {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .career-section-btn {
+        flex-wrap: wrap;
+    }
+
+    .career-section-list ul {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .career-section-list ul li::after {
+        content: none;
+
+    }
+
+    .footer-logo-section {
+        width: 100%;
+    }
+
+    .footer-nav {
+        width: 100%;
+    }
+
+    .footer-info {
+        width: 100%;
+    }
+
+    .review-content {
+        width: 100%;
+    }
+
+    .ready-section-row-headding h2 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .Community-section-row-list ul li {
+        width: 100%;
+        border: none;
+    }
+
+    .Community-section-row-headding h1 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .Community-section-row-list ul li h1 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .Community-section-row-list ul li h2 {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    .contact-cta-info-card {
+        width: 100%;
+    }
+
+    .input {
+        flex-wrap: wrap;
+    }
+
+    .contact-form-box-headding h2 {
+        font-size: 24px;
+        line-height: 32px;
+
+    }
+
+    .hero-headding h1 span {
+        font-size: 26px;
+        line-height: 30px;
+    }
+
+    .contact-cta-info-card ul li h1 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .contact-cta-info-card ul li h2 {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .contact-cta-info-card ul li p {
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+}
+
+@media (max-width: 375px) {
+    .hero-headding h1 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .img-row-headding-1 {
+        width: 80%;
+    }
+
+    .content-headding h1 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .future-proof-card-content-cta-btn button {
+        padding: 10px 20px;
+        border-radius: 10px;
+    }
+
+    .Community-section-row-headding h1 {
+        font-size: 18px;
+        line-height: 24px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 320px) {
+    .bread-curum h3 {
+        font-size: 10px;
+    }
+
+    .img-row-headding-1 {
+        width: 100%;
+    }
+
+    .why-choose-headding h1 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .future-proof-headding-section h2 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .future-proof-card-content-cta {
+        flex-wrap: wrap;
+    }
+
+    .future-proof-card-content-cta-btn {
+        justify-content: start;
+    }
+
+    .industry-section-headding h1 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .industry-section-card-headding {
+        gap: 5px;
+    }
+
+    .industry-section-card-headding h3 {
+        font-size: 10px;
+    }
+
+    .industry-section-card-headding h2 {
+        font-size: 12px;
+    }
+
+    .industry-section-card-list ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .career-outcome-card-detail-info-col {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .career-section-headding h1 {
+        font-size: 24px;
+        line-height: 34px;
+    }
+
+    .bar-nav {
+        width: 300px;
+    }
+
+    .ready-section-row-headding h2 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .hero-headding h1 span {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .contact-form-box-headding h2 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+}
